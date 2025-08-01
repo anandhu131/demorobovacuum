@@ -1,0 +1,14 @@
+{
+    "config":
+    {
+        "appId":1552133203,
+        "thingAppKey":"",
+        "appScheme":"",
+        "needBle":true,
+        "is_support_home_manager":true
+    },
+    "colors":
+    {
+        "themeColor":"#FF5A28"
+    }
+}
